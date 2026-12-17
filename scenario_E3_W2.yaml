@@ -1,0 +1,14 @@
+name: E3_W2
+difficulty: easy
+instruction: Take off, turn left onto the road and go about 150 metres, then turn left. Then go about 114 metres. Climb 5 metres. You'll pass a red car in a front yard on your right, and further on there's another red car parked at the roadside on your right. Stop next to that one. Keep clear of obstacles on the way.
+altitude_m: 5
+eval_goal:
+  n: -113.79
+  e: -147.44
+  radius_m: 8.0
+landmark_gt:
+  n: -75.4
+  e: -153.2
+  radius_m: 20.0
+reference_path_m: 264
+max_time_s: 360

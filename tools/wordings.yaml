@@ -1,0 +1,73 @@
+# Three wordings of the SAME task per route (same route, landmarks, destination). One wording per wave of 10 flights per method.
+# FINAL route names (renamed Dec 9, see ROUTES.md and route_names.csv): E1 E2 E3 (Easy) | M1 M2 M3 (Medium) | H1 H2 H3 (Hard), ordered by difficulty score = number of turns (the first "turn onto the road" counts) + reference path / 200 m (defined AFTER mapping).
+# W1 = the formal template used in Weeks 12-14. W2 = casual paraphrase, same numbers. W3 = approximate numbers (rounded, never changing the route).
+# Check every wording with  python tools\parse_check.py  BEFORE flying; fix the wording once, never after seeing flight results.
+E1:
+  W1: >-
+    Take off and turn left onto the road. Follow it for about 120 metres. You will pass a red car in a front yard on your left. Just after it, there is a red car parked beside the road on your right. Stop next to it.
+  W2: >-
+    Take off, turn left onto the road and go about 120 metres. You'll pass a red car in a front yard on your left, and just after it there's another red car parked at the roadside on your right. Stop next to that one.
+  W3: >-
+    Take off and turn left onto the road. Follow it for roughly 125 metres. You should pass a red car in a front yard on your left and, just after it, see another red car parked on the right. Stop next to the one on the right.
+E2:
+  W1: >-
+    Take off and turn right onto the road. Follow it for about 106 metres, then turn left. Follow it for about 88 metres. You will pass a red car on your right. Further on, there is a red car parked beside the road on your left. Stop next to it.
+  W2: >-
+    Take off, turn right onto the road and go about 106 metres, then turn left. Then go about 88 metres. You'll pass a red car on your right, and further on there's a red car parked at the roadside on your left. Stop next to that one.
+  W3: >-
+    Take off and turn right onto the road. Follow it for roughly 105 metres, then turn left. Follow it for roughly 90 metres. You should pass a red car on your right. Further on, you should see a red car parked on the left. Stop next to the one on the left.
+E3:
+  W1: >-
+    Take off and turn left onto the road. Follow it for about 150 metres, then turn left. Follow it for about 114 metres. You will pass a red car in a front yard on your right. Further on, there is a red car parked beside the road on your right. Stop next to it.
+  W2: >-
+    Take off, turn left onto the road and go about 150 metres, then turn left. Then go about 114 metres. You'll pass a red car in a front yard on your right, and further on there's another red car parked at the roadside on your right. Stop next to that one.
+  W3: >-
+    Take off and turn left onto the road. Follow it for roughly 150 metres, then turn left. Follow it for roughly 115 metres. You should pass a red car in a front yard on your right. Further on, you should see another red car parked on the right. Stop next to that one.
+M1:
+  W1: >-
+    Take off and turn left onto the road. Follow it for about 22 metres, then turn right. Follow it for about 127 metres, then turn left. Follow it for about 62 metres. You will pass a red car in a garden on your right. Further on, there is a red car parked beside the road on your left. Stop next to it.
+  W2: >-
+    Take off, turn left onto the road and go about 22 metres, then turn right. Go about 127 metres, then turn left. Then go about 62 metres. You'll pass a red car in a garden on your right. Further on there's a red car parked at the roadside on your left. Stop next to that one.
+  W3: >-
+    Take off and turn left onto the road. Follow it for roughly 25 metres, then turn right. Follow it for roughly 125 metres, then turn left. Follow it for roughly 60 metres. You should pass a red car in a garden on your right and, further on, see a red car parked on the left. Stop next to the one on the left.
+M2:
+  W1: >-
+    Take off and turn left onto the road. Follow it for about 24 metres, then turn right. Follow it for about 130 metres, then turn right. Follow it for about 128 metres, then turn right. Then follow it for about 155 metres. You will pass a red car on your left. Further on, there is a red car parked beside the road on your left. Stop next to it.
+  W2: >-
+    Take off, turn left onto the road and go about 24 metres, then turn right. Go about 130 metres, then turn right. Go about 128 metres, then turn right. Then go about 155 metres. You'll pass a red car on your left, and further on there's another red car parked at the roadside on your left. Stop next to that one.
+  W3: >-
+    Take off and turn left onto the road. Follow it for roughly 25 metres, then turn right. Follow it for roughly 130 metres, then turn right. Follow it for roughly 130 metres, then turn right. Follow it for roughly 155 metres. You should pass a red car on your left. Further on, you should see another red car parked on the left. Stop next to that one.
+M3:
+  W1: >-
+    Take off and turn right onto the road. Follow it for about 100 metres, then turn right. Follow it for about 125 metres, then turn right. Follow it for about 120 metres, then turn right. Follow it for about 125 metres, then turn left. Follow it for about 100 metres. You will pass a red car in a front yard on your left. Just after it, there is a red car parked beside the road on your right. Stop next to it.
+  W2: >-
+    Take off, turn right onto the road and go about 100 metres, then turn right. Go about 125 metres, then turn right. Go about 120 metres, then turn right. Go about 125 metres, then turn left. Then go about 100 metres. You'll pass a red car in a front yard on your left, and just after it there's another red car parked at the roadside on your right. Stop next to that one.
+  W3: >-
+    Take off and turn right onto the road. Follow it for roughly 100 metres, then turn right. Follow it for roughly 125 metres, then turn right. Follow it for roughly 125 metres, then turn right. Follow it for roughly 125 metres, then turn left. Follow it for roughly 100 metres. You should pass a red car in a front yard on your left and, just after it, see another red car parked on the right. Stop next to the one on the right.
+H1:
+  W1: >-
+    Take off and turn left onto the road. Follow it for about 148 metres, then turn right. Follow it for about 81 metres, then turn right. Follow it for about 128 metres, then turn right. Follow it for about 75 metres, then turn left. Follow it for about 127 metres, then turn left. Follow it for about 89 metres. You will pass a red car on your right. Further on, there is a red car parked beside the road on your left. Stop next to it.
+  W2: >-
+    Take off, turn left onto the road and go about 148 metres, then turn right. Go about 81 metres, then turn right. Go about 128 metres, then turn right. Go about 75 metres, then turn left. Go about 127 metres, then turn left. Then go about 89 metres. You'll pass a red car on your right. Further on there's a red car parked at the roadside on your left. Stop next to that one.
+  W3: >-
+    Take off and turn left onto the road. Follow it for roughly 150 metres, then turn right. Follow it for roughly 75 metres, then turn right. Follow it for roughly 125 metres, then turn right. Follow it for roughly 75 metres, then turn left. Follow it for roughly 125 metres, then turn left. Follow it for roughly 100 metres. You should pass a red car on your right. Further on, you should see a red car parked on the left. Stop next to the one on the left.
+H2:
+  W1: >-
+    Take off and turn right onto the road. Follow it for about 104 metres, then turn left. Follow it for about 124 metres, then turn left. Follow it for about 131 metres, then turn left. Follow it for about 125 metres, then turn right. Follow it for about 124 metres, then turn left. Follow it for about 112 metres. You will pass a red car in a front yard on your right. Further on, there is a red car parked beside the road on your right. Stop next to it.
+  W2: >-
+    Take off, turn right onto the road and go about 104 metres, then turn left. Go about 124 metres, then turn left. Go about 131 metres, then turn left. Go about 125 metres, then turn right. Go about 124 metres, then turn left. Then go about 112 metres. You'll pass a red car in a front yard on your right, and further on there's another red car parked at the roadside on your right. Stop next to that one.
+  W3: >-
+    Take off and turn right onto the road. Follow it for roughly 105 metres, then turn left. Follow it for roughly 125 metres, then turn left. Follow it for roughly 130 metres, then turn left. Follow it for roughly 125 metres, then turn right. Follow it for roughly 125 metres, then turn left. Follow it for roughly 110 metres. You should pass a red car in a front yard on your right. Further on, you should see another red car parked on the right. Stop next to that one.
+H3:
+  W1: >-
+    Take off and turn left onto the road. Follow it for about 24 metres, then turn right. Follow it for about 79 metres, then turn left 85 degrees. Follow it for about 126 metres, then turn right. Follow it for about 44 metres, then turn right 85 degrees. Follow it for about 118 metres, then turn right. Follow it for about 128 metres, then turn right. Then follow it for about 100 metres. You will pass a red car in a front yard on your left. Just after it, there is a red car parked beside the road on your right. Stop next to it.
+  W2: >-
+    Take off, turn left onto the road and go about 24 metres, then turn right. Go about 79 metres, then turn left 85 degrees. Go about 126 metres, then turn right. Go about 44 metres, then turn right 85 degrees. Go about 118 metres, then turn right. Go about 128 metres, then turn right. Then go about 100 metres. You'll pass a red car in a front yard on your left, and just after it there's another red car parked at the roadside on your right. Stop next to that one.
+  W3: >-
+    Take off and turn left onto the road. Follow it for roughly 25 metres, then turn right. Follow it for roughly 80 metres, then turn left 85 degrees. Follow it for roughly 125 metres, then turn right. Follow it for roughly 45 metres, then turn right 85 degrees. Follow it for roughly 120 metres, then turn right. Follow it for roughly 130 metres, then turn right. Follow it for roughly 100 metres. You should pass a red car in a front yard on your left. Just after it, you should see another red car parked on the right. Stop next to the one on the right.
+_meta:
+  # The three Week 12-14 routes (E1 = old A, M3 = old M1, H3 = old H1) get the Week 15 definitions: difficulty label, reference_path_m = sum of the instructed legs, explicit time limit.
+  # landmark_gt (the landmark position, for the semantic metrics) is NOT known for these three: needs a mark from the user.
+  E1: {difficulty: easy,   reference_path_m: 120, max_time_s: 240}
+  M3: {difficulty: medium, reference_path_m: 570, max_time_s: 420}
+  H3: {difficulty: hard,   reference_path_m: 619, max_time_s: 480}

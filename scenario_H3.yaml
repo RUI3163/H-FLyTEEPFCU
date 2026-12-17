@@ -1,0 +1,14 @@
+name: H3
+difficulty: hard
+instruction: >-
+  Take off and turn left onto the road. Follow it for about 148 metres, then turn right. Follow it for about 81 metres, then turn right. Follow it for about 128 metres, then turn right. Follow it for about 75 metres, then turn left. Follow it for about 127 metres, then turn left. Follow it for about 89 metres.
+  You will pass a red car on your right. Further on, there is a red car parked beside the road on your left. Stop next to it. Keep clear of obstacles on the way.
+altitude_m: 5
+# Mapped by keyboard flight on Dec 8 (explore_H3_*): 6 turns (left, right, right, right, left, left) from the turn marks 2-6 and the headings in index.jsonl. Used ONLY to score the result after the flight.
+# Legs: start (n -1.0, e 8.0) -> mark 2 (n -3.0, e -140.4) 148.4 m -> mark 3 (n 77.5, e -144.1) 80.6 m -> mark 4 (n 85.2, e -16.6) 127.7 m -> mark 5 (n 9.9, e -18.1) 75.3 m -> mark 6 (n 2.9, e 109.1) 127.4 m -> mark 9 88.6 m.
+# Landmark = red car on the RIGHT (mark 8, n 37.4 e 114.4); target = red car on the LEFT (mark 9, n 91.4 e 108.6). User, Dec 8. Both cars are after the last turn, landmark first.
+eval_goal: {n: 91.4, e: 108.6, radius_m: 8.0}
+landmark_gt: {n: 37.4, e: 114.4, radius_m: 15.0}
+# reference_path_m = polyline through start, the five turn points and mark 9 (sum of the legs above), the same definition for every route of Week 15.
+reference_path_m: 648
+max_time_s: 500

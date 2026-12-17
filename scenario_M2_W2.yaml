@@ -1,0 +1,14 @@
+name: M2_W2
+difficulty: medium
+instruction: Take off, turn left onto the road and go about 22 metres, then turn right. Go about 127 metres, then turn left. Then go about 62 metres. Climb 5 metres. You'll pass a red car in a garden on your right. Further on there's a red car parked at the roadside on your left. Stop next to that one. Keep clear of obstacles on the way.
+altitude_m: 5
+eval_goal:
+  n: 126.2
+  e: -77.9
+  radius_m: 8.0
+landmark_gt:
+  n: 144.5
+  e: -59.0
+  radius_m: 20.0
+reference_path_m: 212
+max_time_s: 360

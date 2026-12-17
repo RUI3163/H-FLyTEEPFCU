@@ -1,0 +1,10 @@
+name: H1_W3
+instruction: Take off and turn left onto the road. Follow it for roughly 25 metres, then turn right. Follow it for roughly 80 metres, then turn left 85 degrees. Follow it for roughly 125 metres, then turn right. Follow it for roughly 45 metres, then turn right 85 degrees. Follow it for roughly 120 metres, then turn right. Follow it for roughly 130 metres, then turn right. Follow it for roughly 100 metres. Climb 5 metres. You should pass a red car in a front yard on your left. Just after it, you should see another red car parked on the right. Stop next to the one on the right. Keep clear of obstacles on the way.
+altitude_m: 5
+eval_goal:
+  n: 6.0
+  e: -127.5
+  radius_m: 8.0
+reference_path_m: 619
+max_time_s: 480
+difficulty: hard

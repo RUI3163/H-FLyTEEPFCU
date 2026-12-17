@@ -1,0 +1,10 @@
+name: M1_W3
+instruction: Take off and turn right onto the road. Follow it for roughly 100 metres, then turn right. Follow it for roughly 125 metres, then turn right. Follow it for roughly 125 metres, then turn right. Follow it for roughly 125 metres, then turn left. Follow it for roughly 100 metres. Climb 5 metres. You should pass a red car in a front yard on your left and, just after it, see another red car parked on the right. Stop next to the one on the right. Keep clear of obstacles on the way.
+altitude_m: 5
+eval_goal:
+  n: 6.0
+  e: -127.5
+  radius_m: 8.0
+reference_path_m: 570
+max_time_s: 420
+difficulty: medium

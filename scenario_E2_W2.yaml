@@ -1,0 +1,14 @@
+name: E2_W2
+difficulty: easy
+instruction: Take off, turn right onto the road and go about 106 metres, then turn left. Then go about 88 metres. Climb 5 metres. You'll pass a red car on your right, and further on there's a red car parked at the roadside on your left. Stop next to that one. Keep clear of obstacles on the way.
+altitude_m: 5
+eval_goal:
+  n: 90.15
+  e: 110.38
+  radius_m: 8.0
+landmark_gt:
+  n: 38.3
+  e: 115.1
+  radius_m: 15.0
+reference_path_m: 193
+max_time_s: 300

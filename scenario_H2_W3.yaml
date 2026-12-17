@@ -1,0 +1,14 @@
+name: H2_W3
+difficulty: hard
+instruction: Take off, turn right onto the road and go roughly 105 metres, then turn left. Go roughly 125 metres, then turn left. Go roughly 130 metres, then turn left. Go roughly 125 metres, then turn right. Go roughly 120 metres, then turn left. Then go roughly 110 metres. Climb 5 metres. You should pass a red car in a front yard on your right. Further on, you should see another red car parked on the right. Stop next to that one. Keep clear of obstacles on the way.
+altitude_m: 5
+eval_goal:
+  n: -114.14
+  e: -145.84
+  radius_m: 8.0
+landmark_gt:
+  n: -77.53
+  e: -154.08
+  radius_m: 20.0
+reference_path_m: 719
+max_time_s: 600

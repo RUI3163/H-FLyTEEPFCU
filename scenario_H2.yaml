@@ -1,0 +1,16 @@
+name: H2
+# Final route name H2 (draft name H4 on Dec 9). Replaces the refused grey-landmark route that had this name; see ROUTES.md.
+difficulty: hard
+instruction: >-
+  Take off and turn right onto the road. Follow it for about 104 metres, then turn left. Follow it for about 124 metres, then turn left. Follow it for about 131 metres, then turn left. Follow it for about 125 metres, then turn right. Follow it for about 124 metres, then turn left. Follow it for about 112 metres.
+  You will pass a red car in a front yard on your right. Further on, there is a red car parked beside the road on your right. Stop next to it. Keep clear of obstacles on the way.
+altitude_m: 5
+# Mapped by keyboard flight on Dec 9 (index.jsonl, "H3" remap): start mark 1 (n -1.0, e 8.0) -> mark 2 (n 4.8, e 111.3) -> mark 3 (n 128.6, e 112.8) -> mark 4 (n 130.2, e -18.2) -> mark 5 (n 5.4, e -17.0) -> mark 6 (n -1.9, e -140.3) -> south to mark 9. Used ONLY to score the result after the flight.
+# Turns: right onto the road, left, left, left, right, left = 6 (the first one counts). Landmark = mark 8 (red car in a front yard on the RIGHT = west side while flying south; n -77.5, e -154.1, the apex of the detour in route.png), target = mark 9 (red car on the RIGHT; n -114.1, e -145.8).
+# The user said (Dec 9) that landmark and target are the same as in E5 (same road, same two cars). Colours (red) are ASSUMED until t_yolo_check confirms them. The wiggle near mark 8 is the user steering to the landmark, NOT the instructed route.
+# NOT yet checked: no third red car in the final leg (tools\t_yolo_check.py --from-m 611 --to-m 740 on the mapping run). Same side for landmark and target: only a synthetic executor test so far.
+eval_goal: {n: -114.14, e: -145.84, radius_m: 8.0}
+landmark_gt: {n: -77.53, e: -154.08, radius_m: 20.0}
+# reference_path_m = polyline through marks 1 -> 2 -> 3 -> 4 -> 5 -> 6 -> 9 (103.5 + 123.7 + 131.0 + 124.8 + 123.5 + 112.4 = 719.0 m), the same definition for every route of Week 15.
+reference_path_m: 719
+max_time_s: 600

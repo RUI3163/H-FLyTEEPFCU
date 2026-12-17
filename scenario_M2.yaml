@@ -1,0 +1,15 @@
+name: M2
+difficulty: medium   # label as given by the user (route list E2,E3,M2,M3,H2,H3); it has 3 turns, same as E3: see README_m16d.md
+instruction: >-
+  Take off and turn left onto the road. Follow it for about 22 metres, then turn right. Follow it for about 127 metres, then turn left. Follow it for about 62 metres.
+  You will pass a red car in a garden on your right. Further on, there is a red car parked beside the road on your left. Stop next to it. Keep clear of obstacles on the way.
+altitude_m: 5
+# Mapped by keyboard flight on Dec 8 (explore_M2_*): start (n -1.0, e 8.0) -> right turn near (n 0.3, e -14.5) -> left turn near (n 127.5, e -15.6) -> final leg straight west to mark 9. Used ONLY to score the result after the flight.
+# The wandering path after mark 3 in route.png is the user steering to the landmark, NOT the instructed route. Target = red car on the LEFT at mark 9 (n 126.2, e -77.9).
+# Landmark = red car in a garden on the RIGHT (north side). No mark 8 was dropped; the user confirmed (Dec 8) that the landmark is at the apex of the detour in route.png (labels 200 m / 202 m): n 144.5, e -59.0, radius 20 m.
+eval_goal: {n: 126.2, e: -77.9, radius_m: 8.0}
+landmark_gt: {n: 144.5, e: -59.0, radius_m: 20.0}
+# reference_path_m = polyline through start, the two turn points and mark 9 (22.5 + 126.9 + 62.3 m), the same definition for every route of Week 15.
+reference_path_m: 212
+max_time_s: 360
+# FIXED Dec 11: this file had been overwritten with the draft M4 / old M3 route (goal -26.0, 114.03; reference path 436), so the W1 batch of M2 flown on Dec 9-10 was scored against the WRONG goal. Restored from the Dec 8 file (goal 126.2, -77.9), altitude 5 m.

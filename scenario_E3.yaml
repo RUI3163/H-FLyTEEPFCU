@@ -1,0 +1,16 @@
+name: E3
+# Final route name E3 (draft name E5 on Dec 9). Replaces the refused grey-landmark route that had this name; see ROUTES.md.
+difficulty: easy
+instruction: >-
+  Take off and turn left onto the road. Follow it for about 150 metres, then turn left. Follow it for about 114 metres.
+  You will pass a red car in a front yard on your right. Further on, there is a red car parked beside the road on your right. Stop next to it. Keep clear of obstacles on the way.
+altitude_m: 5
+# Mapped by keyboard flight on Dec 9 (index.jsonl, E3 remap): start mark 1 (n -1.0, e 8.0) -> left turn at mark 2 (n 0.5, e -141.9; then south) -> goal mark 9. Used ONLY to score the result after the flight.
+# Landmark = red car in a front yard on the RIGHT (west side, mark 8 = apex of the detour in route.png, n -75.4 e -153.2); target = red car on the RIGHT (mark 9, n -113.8 e -147.4). Sides per the user (Dec 9); the colour (red) is ASSUMED, not yet confirmed.
+# The wiggle between 204 m and 241 m in route.png is the user steering to the landmark, NOT the instructed route.
+# NOT yet checked: no third red car in the final leg (tools\t_yolo_check.py --from-m 150 --to-m 280). Landmark and target on the SAME side is new (only tested with a synthetic executor test so far).
+eval_goal: {n: -113.79, e: -147.44, radius_m: 8.0}
+landmark_gt: {n: -75.4, e: -153.2, radius_m: 20.0}
+# reference_path_m = polyline through marks 1 -> 2 -> 9 (149.9 + 114.4 m = 264.3 m), the same definition for every route of Week 15.
+reference_path_m: 264
+max_time_s: 360

@@ -1,0 +1,16 @@
+name: M3
+# M3 REDEFINED on Dec 9 (user's decision, before any M3 flight): the old target (red car on the left, 440 m) is dropped; the old landmark (red car on the left, mark 8, 361 m) is now the TARGET; the landmark is a red car on the LEFT passed before it (side CORRECTED Dec 11: the first wording said right, which was wrong; the 20 W1 flights flown with it are archived as *_wrongprompt).
+difficulty: medium
+instruction: >-
+  Take off and turn left onto the road. Follow it for about 24 metres, then turn right. Follow it for about 130 metres, then turn right. Follow it for about 128 metres, then turn right. Then follow it for about 76 metres.
+  You will pass a red car on your left. Further on, there is a red car parked beside the road on your left. Stop next to it. Keep clear of obstacles on the way.
+altitude_m: 5
+# Mapped by keyboard flight on Dec 9 (index.jsonl, M3 remap): start mark 1 (n -1.0, e 8.0) -> right turn at mark 2 (n -1.7, e -15.8) -> right turn at mark 3 (n 128.1, e -15.1) -> right turn at mark 4 (n 128.9, e 112.8) -> south to mark 8. Used ONLY to score the result after the flight.
+# TARGET = old mark 8 (n 52.75, e 114.33), red car on the LEFT (facing south the left is the east side). yolo_check (Dec 9, 285-440 m) shows it as red, left edge of the road, at about 355 m.
+eval_goal: {n: 52.75, e: 114.33, radius_m: 8.0}
+# LANDMARK = red car on the LEFT (east side), before the target. The position below is the OLD estimate for a car on the RIGHT and is therefore NOT VALID for the left landmark. Do not use it. Replace it with the car's position from tools\t_redcar_map.py (redcars.csv) before the semantic metrics are computed.
+landmark_gt: {n: 108.0, e: 109.5, radius_m: 15.0}
+# reference_path_m = polyline marks 1 -> 2 -> 3 -> 4 -> 8 (23.8 + 129.8 + 127.9 + 76.2 = 357.7 m), same definition as every route of Week 15. Difficulty score = 4 turns + 358/200 = 5.79.
+reference_path_m: 358
+max_time_s: 420
+# Checked on Dec 9 (yolo_check frames, 285-440 m): red car on the right at 285-306 m, red car on the left at 322-355 m, both tagged red. The old target (a third red car on the left at 365-435 m) lies BEYOND the new goal, so the last leg now holds exactly two red cars. Opposite sides (right, then left) are the same pattern as E2, M2 and H1.

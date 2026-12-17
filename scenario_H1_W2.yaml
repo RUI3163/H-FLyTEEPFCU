@@ -1,0 +1,10 @@
+name: H1_W2
+instruction: Take off, turn left onto the road and go about 24 metres, then turn right. Go about 79 metres, then turn left 85 degrees. Go about 126 metres, then turn right. Go about 44 metres, then turn right 85 degrees. Go about 118 metres, then turn right. Go about 128 metres, then turn right. Then go about 100 metres. Climb 5 metres. You'll pass a red car in a front yard on your left, and just after it there's another red car parked at the roadside on your right. Stop next to that one. Keep clear of obstacles on the way.
+altitude_m: 5
+eval_goal:
+  n: 6.0
+  e: -127.5
+  radius_m: 8.0
+reference_path_m: 619
+max_time_s: 480
+difficulty: hard

@@ -1,0 +1,21 @@
+# Python 3.11
+numpy
+opencv-python
+pydantic>=2.5
+pytest
+# Project AirSim client (NOT classic AirSim):
+#   git clone https://github.com/iamaisim/ProjectAirSim
+#   pip install -e ProjectAirSim/client/python/projectairsim
+pyyaml
+networkx
+
+# M4 VLM + grounding (laptop only; not needed for pytest)
+torch
+transformers
+accelerate
+bitsandbytes
+pillow
+open_clip_torch
+
+# Onboard lightweight AI (YOLO nano); CPU is enough, not needed for pytest
+ultralytics
